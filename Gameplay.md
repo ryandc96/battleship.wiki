@@ -2,10 +2,10 @@
 
 Players take turns firing a shot to attack enemy ships.
 
-On your turn, clock on letter and a number of a row and column on the grid. Your opponent checks that space on their lower grid, and says "miss" if there are no ships there, or "hit" if you guessed a space that contained a ship.
+On your turn, click on letter and a number of a row and column on the grid. The  game checks that space on their lower grid, and says "miss" if there are no ships there, or "hit" if you clicked on a space that contained an enemy ship.
 
-Mark your shots on your upper grid, with white pegs for misses and red pegs for hits, to keep track of your guesses.
+An explosion will sound and display on the screen if your hit is successful. If you miss, an icon will appear to indicate such.
 
-When one of your ships is hit, put a red peg into that ship on your lower grid at the location of the hit. Whenever one of your ships has every slot filled with red pegs, you must announce to your opponent that he has sunk your ship.
+Like wise when one of your ships is hit, an explosion icon will be shown on your screen. Whenever one of your ships has every slot filled with explosions, your ship will sink! 
 
-Victory: The first player to sink all opposing ships wins.
+If you lose all your ships you lose, but if you sink your opponents first - you will be crowned victorious!
