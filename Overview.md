@@ -14,4 +14,12 @@ player to sink all their opponents ships is the winner.
 We will be creating this app for Android mobile devices, so that
 friends can play against each other on their phones. In the future we
 may also target iPhones. By creating for Android, we leverage the most
-popular mobile platform to 
+popular mobile platform to ensure high uptake of our game.
+
+## Visual Style ##
+We will be aiming for a very old school visual style. The overall
+motif is sepia, age-of-sail chart style drawings. Grid pages should
+look hand-drawn, and ship drawings should appropriately old.
+
+
+
