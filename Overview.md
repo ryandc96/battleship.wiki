@@ -19,7 +19,8 @@ popular mobile platform to ensure high uptake of our game.
 ## Visual Style ##
 We will be aiming for a very old school visual style. The overall
 motif is sepia, age-of-sail chart style drawings. Grid pages should
-look hand-drawn, and ship drawings should appropriately old.
+** look ** hand-drawn, and ship drawings should appropriately old.
 
 
+## Audio Style ##
 
