@@ -2,32 +2,59 @@
 
 #Bitmaps>>#
 
-** Aircraft Carrier **
+**Aircraft Carrier**
+
 ship_1_carrier.bmp
-** Battleship **
+
+**Battleship**
+
 ship_2_battleship.bmp
-** Submarine **
+
+**Submarine**
+
 ship_3_sub.bmp
-** Destroyer **
+
+**Destroyer**
+
 ship_4_dest.bmp
-** Patrol Boat **
+
+**Patrol Boat**
+
 ship_5_patrol.bmp
-** Hit **
+
+**Hit**
+
 explosion.bmp
-** Miss **
+
+**Miss**
+
 miss.bmp
-** Grid **
+
+**Grid**
+
 grid.bmp
 
+
 #Sounds>>#
-** Hit **
+
+**Hit**
+
 hit.wav
-** Miss **
+
+**Miss**
+
 miss.wav
-** Ship destroyed **
+
+**Ship destroyed**
+
 shipdest.wav
-** Game Over - Defeat **
+
+**Game Over - Defeat**
+
 defeat.wav
-** Game Over - Victory **
+
+**Game Over - Victory**
+
 win.wav
+
 
