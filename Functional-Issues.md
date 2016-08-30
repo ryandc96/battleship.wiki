@@ -11,3 +11,5 @@ Coordinates are incorrect when you click on a spot that has already been hit.
 Game freezes temporarily when it finishes.
 
 High scores are not retained once the game has closed.
+
+Shots counter increases when clicking on a square that has already been hit.
