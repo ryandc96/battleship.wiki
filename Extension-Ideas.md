@@ -1,10 +1,10 @@
 # Extension Ideas
--Multiplayer Support
+- Multiplayer Support
 
--Explosion Graphic
+- Explosion Graphic
 
--Mobile Support
+- Mobile Support
 
--Gamepad support
+- Gamepad support
 
--Online high scores
+- Online high scores
