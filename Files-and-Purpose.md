@@ -54,13 +54,43 @@ This includes a number of utility methods for drawing and interacting with the M
 
 ##Files in /src/Models##
 
-**
-**
-**
-**
-**
-**
-**
+*AIHardPlayer.vb*
+
+Contains the Hard code for the AI player, its behavior in the game.
+
+*AIMediumPlayer.vb*
+
+Contains the Medium code for the AI player, its behavior in the game.
+
+
+*AIOption.vb*
+
+Enum for the different AI difficulties.
+
+*AIPlayer.vb*
+
+Contains the Easy code for the AI player, its behavior in the game.
+
+*AttackResult.vb*
+
+Triggers after a shot has been made, checks the result of that shot
+
+*BattleShipsGame.vb*
+
+Controls most of the game
+- adds players
+- checks if ships are deployed
+- allows a player to shoot then swap players
+- checks if player are destroyed
+
+*Direction.vb*
+
+Enum for the direction of the ship 
+
+*ISeaGrid.vb*
+
+An interface that sets the grid and allows players to see and attack the other players grid
+
 *TileView.vb*
 The values that are visible for a given tile.
 
