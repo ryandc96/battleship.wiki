@@ -61,4 +61,29 @@ This includes a number of utility methods for drawing and interacting with the M
 **
 **
 **
+Name: TileView.vb
+Description: The values that are visible for a given tile.
+
+Name: Tile.vb
+Description: The game tile to be used, it knows its location and if a ship has been shot previously.
+
+Name: ShipName.vb
+Description: This file describes the names of all the ships in the game.
+
+Name: Ship.vb
+Description: This is the ship class. All the information about a ship are encapsulated inside it. Details: shipname,size,numberofhits,and if it has been deployed or destroyed.
+
+Name: SeaGridAdapter.vb
+Description: Allows the player to change their view of the sea. Whenever a ship occupies a tile the sea tile will be changed into a ship tile. 
+
+Name: SeaGrid.vb
+Description: The sea display upon which the ships are deployed
+
+Name: ResultofAttack
+Description: 5 attributes of an enumeration describing the outcome of an attack action.
+
+Name: Player
+Description: The player has their own _PlayerGrid which is a normal seagrid where ships can be seen. This describes all the actions a player may make.
+This includes all the deployment actions, attack results, result of a miss, scoring, hits, and shots.
+
 
