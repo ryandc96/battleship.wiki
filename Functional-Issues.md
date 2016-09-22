@@ -36,4 +36,4 @@ Music not supplied to PlayMusic
 
 9) Attempts to place ships and then play results in "Ships can't fit on the board"
 
-10) Can't enter name for score.
+10) Entering name in scores doesn't show up - score is recorded, but no feedback when typing.
