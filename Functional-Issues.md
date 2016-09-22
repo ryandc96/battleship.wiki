@@ -13,3 +13,9 @@ Game freezes temporarily when it finishes. Does not show a win/lose screen, goes
 High scores are not retained once the game has closed.
 
 Shots counter increases when clicking on a square that has already been hit.
+
+##Post-conversion functional issues##
+
+Unable to locate /Users/solitaire/Dropbox/Uni/SD1/git/battleship/bin/Debug/battleship.app/Contents/Resources/../Resources/sounds/siren.wav sound effect file at /Users/solitaire/Dropbox/Uni/SD1/git/battleship/bin/Debug/battleship.app/Contents/Resources/../Resources/sounds//Users/solitaire/Dropbox/Uni/SD1/git/battleship/bin/Debug/battleship.app/Contents/Resources/../Resources/sounds/siren.wav
+Error loading sound effect: Unrecognized music format
+Music not supplied to PlayMusic
