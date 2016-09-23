@@ -34,6 +34,6 @@
 Error loading sound effect: Unrecognized music format
 Music not supplied to PlayMusic
 
-9) Attempts to place ships and then play results in "Ships can't fit on the board"
+9) Attempts to place ships and then play results in "Ships can't fit on the board"// Game placement board does not match with game board.
 
-10) Entering name in scores doesn't show up - score is recorded, but no feedback when typing.
+10) Entering name in scores doesn't show up - score is recorded, but no feedback when typing. //  typing not displaying 
