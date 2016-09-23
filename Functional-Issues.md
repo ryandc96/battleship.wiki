@@ -4,9 +4,9 @@
 
 2) Ships can't be placed vertically - button doesn't work.
 
-3) When the AI destroy's one of your ships it says "The AI has destroyed the enemy's ship".
+3) When the AI destroy's one of your ships it says "The AI has destroyed the enemy's ship".  -- Not a bug.
 
-4) Coordinates start from 0,0 at the top left corner. Slightly odd, but not really a bug.
+4) Coordinates start from 0,0 at the top left corner. Slightly odd, but not really a bug.    -- Not a bug.
 
 5) Game freezes temporarily when it finishes. Does not show a win/lose screen, goes straight to main menu.
 
